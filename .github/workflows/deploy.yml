@@ -49,6 +49,6 @@ jobs:
             -o IdentitiesOnly=yes \
             -o BatchMode=yes \
             -o StrictHostKeyChecking=yes \
-            root@76.13.160.239 \
+            root@179.236.91.62 \
             /usr/local/bin/deploy-scalyns-site.sh
 #
